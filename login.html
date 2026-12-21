@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Matrimony Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+
+    <div class="login-container">
+
+        <a href="index.html" class="back-home">← Back to Home</a>
+
+        <div class="login-box">
+
+            <h1>💍 Matrimony Hub</h1>
+            <p id="formDescription">Welcome Back! Please Login</p>
+
+            <div class="form-tabs">
+                <button type="button" id="loginTab"
+                    onclick="showLogin()">Login</button>
+
+                <button type="button" id="registerTab"
+                    onclick="showRegister()">Register</button>
+            </div>
+
+            <!-- Login Form -->
+            <form id="loginForm">
+
+                <label>Email Address</label>
+                <input type="email" id="loginEmail"
+                    placeholder="Enter your email" required>
+
+                <label>Password</label>
+                <div class="password-field">
+                    <input type="password" id="loginPassword"
+                        placeholder="Enter password" required>
+                    <button type="button"
+                        onclick="togglePassword('loginPassword')">
+                        Show
+                    </button>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Login
+                </button>
+
+            </form>
+
+            <!-- Registration Form -->
+            <form id="registerForm" style="display:none;">
+
+                <label>Full Name</label>
+                <input type="text" id="registerName"
+                    placeholder="Enter your full name" required>
+
+                <label>Email Address</label>
+                <input type="email" id="registerEmail"
+                    placeholder="Enter your email" required>
+
+                <label>Password</label>
+                <input type="password" id="registerPassword"
+                    placeholder="Create password" minlength="6" required>
+
+                <label>Confirm Password</label>
+                <input type="password" id="confirmPassword"
+                    placeholder="Confirm password" minlength="6" required>
+
+                <button type="submit" class="submit-btn">
+                    Create Account
+                </button>
+
+            </form>
+
+            <p id="message"></p>
+
+            <p class="login-footer">
+                Your Matrimony Journey Starts Here ❤️
+            </p>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
